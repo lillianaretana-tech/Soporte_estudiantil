@@ -1,7 +1,2 @@
 # Ahora Sí Entiendo
-
-Versión inicial. Subir los cuatro archivos web a la raíz de GitHub Pages. No requiere compilación. Necesita internet para consultar Supabase. La clave en config.js es publicable, no administrativa. El progreso se guarda localmente. La base remota contiene 11 lecciones y 11 preguntas; no es todavía un currículo completo.
-
-Tablas de lectura: ase_subjects, ase_units, ase_lessons, ase_questions. Tablas privadas de progreso aún no integradas: ase_progress, ase_attempts.
-
-Prueba local: python -m http.server 8000 desde esta carpeta y abrir http://localhost:8000.
+Subir todos los archivos de este ZIP a la raíz del repositorio Soporte_estudiantil. No borrar la base de datos. Conserva las claves locales de progreso. El contenido de recuperación funciona localmente; Supabase aporta bases de apoyo cuando está disponible. Fecha final provisional 12 de febrero. Instalar desde menú del navegador. Versión integrada basada en el complemento de 35 bloques y la versión local v2; no es una copia exacta del último repositorio. Verificar cobertura con temarios originales y probar en teléfono antes de entregar. Las preguntas son breves, no equivalen a un examen oficial.
